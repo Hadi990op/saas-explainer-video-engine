@@ -1,0 +1,38 @@
+{
+  "name": "TaskFlow",
+  "tagline": "Project management, simplified",
+  "pain_points": [
+    "Manual tasks eating your time",
+    "Data scattered across tools",
+    "Team collaboration is chaotic"
+  ],
+  "features": [
+    {
+      "title": "Automate Everything",
+      "icon": "bolt",
+      "description": "Set up workflows in minutes, not hours."
+    },
+    {
+      "title": "Real-time Analytics",
+      "icon": "chart",
+      "description": "Track everything that matters in one dashboard."
+    },
+    {
+      "title": "Enterprise Security",
+      "icon": "shield",
+      "description": "Bank-grade encryption and compliance built-in."
+    }
+  ],
+  "proof": "Trusted by 10,000+ teams worldwide",
+  "cta": "Start your free trial today",
+  "url": "https://taskflow.com",
+  "style": "modern_blue",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "stats": [
+    {"value": "10k+", "label": "Active Users"},
+    {"value": "99.9%", "label": "Uptime"},
+    {"value": "4.9/5", "label": "Rating"}
+  ]
+}
